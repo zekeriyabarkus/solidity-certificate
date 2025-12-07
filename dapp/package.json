@@ -1,0 +1,16 @@
+{
+  "name": "dapp",
+  "version": "1.0.0",
+  "description": "CertificateRegistry - Blockchain tabanlı sertifika doğrulama sistemi",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "deploy": "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:local": "npx hardhat run scripts/deploy.js --network localhost",
+    "clean": "npx hardhat clean"
+  },
+  "devDependencies": {
+    "hardhat": "^2.19.0",
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0"
+  }
+}
